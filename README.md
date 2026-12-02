@@ -27,8 +27,8 @@ A Machine Learning web application built with **Streamlit** and **Scikit-learn**
 ## 🚀 Run Locally
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/vanshvj2005/Heart-disease-prediction.git
+   cd Heart-disease-prediction
    ```
 2. Install dependencies:
    ```bash
