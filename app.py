@@ -3,9 +3,9 @@ import pandas as pd
 import joblib 
 
 #load saved model, scaler and expected columns
-model = joblib.load("pkl files/KNN_heart_model.pkl")
-scaler = joblib.load("pkl files/heart_scaler.pkl")
-expected_columns = joblib.load("pkl files/heart_columns.pkl")
+model = joblib.load("KNN_heart_model.pkl")
+scaler = joblib.load("heart_scaler.pkl")
+expected_columns = joblib.load("heart_columns.pkl")
 
 #collect user input
 #use of pickle saved model
